@@ -73,9 +73,28 @@ I'm continuously exploring modern technologies, improving my design skills, and 
 <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vite,jest&theme=dark"/>
 </p>
 
+**Game Development**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=godot,unity,cs,blender&theme=dark"/>
+</p>
+
+**Areas of Interest**
+- 2D & 3D Game Development
+- Game Mechanics & Logic
+- Level Design
+- Game UI/UX Design
+- Character & Environment Design
+- Interactive Gameplay
+
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=3&width=100%"/>
 </div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=3&width=100%"/>
+</div>
+
 
 ---
 
