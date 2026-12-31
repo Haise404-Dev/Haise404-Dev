@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:5A0000,50:FF0033,75:5A0000,100:000000&height=260&section=header&text=Christopher%20Ledesma&fontSize=46&fontColor=FFFFFF&animation=twinkling&fontAlignY=32&desc=FRONTEND%20DEVELOPER%20%2F%2F%20UI-UX%20DESIGNER&descAlignY=55&descSize=16&descColor=FF3B3B" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:5A0000,50:FF0033,75:5A0000,100:000000&height=260&section=header&text=CHRISTOHPHER%20JHO%20LEDESMA&fontSize=46&fontColor=FFFFFF&animation=twinkling&fontAlignY=32&desc=FRONTEND%20DEVELOPER%20%2F%2F%20UI-UX%20DESIGNER&descAlignY=55&descSize=16&descColor=FF3B3B" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2800&pause=900&color=FF0033&center=true&vCenter=true&width=850&lines=FRONTEND+DEVELOPER;UI%2FUX+DESIGNER;CREATING+MODERN+DIGITAL+EXPERIENCES;ALWAYS+LEARNING.+ALWAYS+BUILDING."/>
 
